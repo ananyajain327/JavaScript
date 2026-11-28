@@ -32,3 +32,28 @@ const myFunction=function(){
 }
 
 console.log(typeof bigNumber)
+
+
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+//memory-> stack (Primitive)->copy of variable, heap(Non-primitive)->reference of original value
+
+let myYoutubeName="ananya"
+let anotherName=myYoutubeName
+anotherName="chaiaurcode"
+console.log(myYoutubeName)
+console.log(anotherName)
+
+let userOne={
+    email:"user@gmail.com",
+    upi: "user@ybl"
+}
+
+let userTwo=userOne
+userTwo.email="user2@gmail.com"
+
+console.log(userOne.email)
+console.log(userTwo.email)
+
+
+
